@@ -1,25 +1,19 @@
-# personalwebsite2022
+Personal Portfolio Website
 
-## Project setup
-```
-npm install
-```
+Live Demo
 
-### Compiles and hot-reloads for development
-```
-npm run serve
-```
+👉   https://fellowbeard.com/
 
-### Compiles and minifies for production
-```
-npm run build
-```
+Overview
 
-### Lints and fixes files
-```
-npm run lint
-```
+A personal portfolio built with Vue.js showcasing my experience as a backend and full-stack engineer, including skills in Rails, React/Redux, Kafka, and API-driven systems.
 
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
-# personalwebsite2022
+Tech Stack
+Vue.js
+JavaScript
+CSS
+Devicon
+Features
+Dynamic skills grid
+Responsive layout
+Clean UI focused on readability
