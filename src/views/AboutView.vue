@@ -23,34 +23,32 @@
               <div class="card-body">
                 <h1 class="card-title display-4">Software Engineer</h1>
                 <p>
-                  Hi, I'm Michael Beard, and I've had an exciting journey into software development.
+                  Hi, I'm Michael Beard, a backend and full-stack software engineer with experience building production
+                  systems using Ruby on Rails, React, Redux, PostgreSQL, and Apache Kafka.
                   <br />
                   <br />
 
-                  Before my initiation into the tech world, I managed a brick and mortar gallery space, showcasing the
-                  work of burgeoning industrial designers from New York City. Together, with a small team, we helped
-                  launch their work into production with great success. The gallery expanded into three locations, and
-                  included designers from the UK, France, Italy, and Spain.
+                  Most recently, I worked as a Software Engineer at Booz Allen Hamilton on the VA Caseflow platform,
+                  building and maintaining applications that support complex appeals workflows. My work included backend
+                  feature development, API integrations, test coverage improvements, performance optimization, bug
+                  reduction, and user-facing features built with React and Redux.
                   <br />
                   <br />
 
-                  From there, I explored my own creative impulses as a videographer and editor, directing/editing music
-                  videos, and visuals for music festivals and raves.
+                  I enjoy working on systems with real-world complexity: workflow engines, data-heavy applications,
+                  service integrations, and tools that help users move through complicated processes more efficiently.
                   <br />
                   <br />
 
-                  Expanding my creativity to the natural world, I worked with a small farm in Hawaii, designing a large
-                  greenhouse, and terraforming the surrounding land into an orchard.
+                  Before software engineering, my background spanned design, video production, small business
+                  operations, and agriculture. That path shaped how I work today: I bring strong communication, creative
+                  problem-solving, attention to detail, and a practical sense of how software supports real people doing
+                  real work.
                   <br />
                   <br />
 
-                  Most recently, I attended Actualize Coding Bootcamp, where I learned the fundamentals and best
-                  practices in full-stack web development in areas of project architecture, and how to effectively
-                  self-teach new technologies.
-                  <br />
-                  <br />
-                  Now, I pour my creative passion into software engineering. All of my past experience running a small
-                  business, and as a visual artist, has refined my communication skills and attention to detail.
+                  I'm currently looking for backend and full-stack engineering opportunities where I can contribute to
+                  scalable systems, clean architecture, strong testing practices, and thoughtful user experiences.
                 </p>
               </div>
             </a>
