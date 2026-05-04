@@ -1,19 +1,13 @@
-Personal Portfolio Website
+## Live Site
+https://fellowbeard.com
 
-Live Demo
+## Overview
+Personal portfolio showcasing backend and full-stack experience (Rails, React/Redux, Kafka, APIs)
 
-👉   https://fellowbeard.com/
+## Tech Stack
+Vue.js, JavaScript, CSS
 
-Overview
-
-A personal portfolio built with Vue.js showcasing my experience as a backend and full-stack engineer, including skills in Rails, React/Redux, Kafka, and API-driven systems.
-
-Tech Stack
-Vue.js
-JavaScript
-CSS
-Devicon
-Features
-Dynamic skills grid
-Responsive layout
-Clean UI focused on readability
+## Features
+- Responsive design
+- Skills grid
+- Project showcase
