@@ -6,34 +6,18 @@
     <div class="row">
       <div class="card-columns">
         <!-- <article class="card"> -->
-        <a target="_blank" rel="noopener noreferrer" href="https://bisbeeplusclone.web.app/">
+        <a target="_blank" rel="noopener noreferrer" href="https://taskflow-frontend-eta-pink.vercel.app/">
           <article class="card">
-            <img class="card-img" src="/docs/assets/img/disneyplusmemphis.png" alt="Card image" />
-
-            <div class="card-body">
-              <ul>
-                <li>
-                  A frontend single-page clone web application built with React, Styled Components, Redux, Google login
-                  authentication, and deployed with Firebase
-                </li>
-              </ul>
-            </div>
-          </article>
-        </a>
-        <a target="_blank" rel="noopener noreferrer" href="https://plantfab.netlify.app/">
-          <article class="card">
-            <img class="card-img" src="/docs/assets/img/plantfabmemphis.png" alt="Card image" />
+            <img class="card-img" src="/docs/assets/img/taskflow.png" alt="Card image" />
             <!-- <div class="overlay">
                     <h2 class="card-title title">PlantFab</h2>
                   </div> -->
             <div class="card-body">
               <ul>
                 <li>
-                  A full-stack web application integrated with Twilio API via Ruby gem that helps you to remind yourself
-                  to give your plants care.
+                  A full-stack workflow management app for tracking task ownership, priority and status, using React,
+                  Ruby on Rails, Vite, Tailwind CSS, and PostgreSQL
                 </li>
-                <li>Frontend multi-page application built with npm, webpack, Vue.js, and Bootstrap</li>
-                <li>Backend RESTful API using MVC architecture built with Ruby on Rails</li>
               </ul>
             </div>
           </article>
